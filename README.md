@@ -1,2 +1,2 @@
 # apana_college_demo
-author -jeet
+author -jeet or jyotisman
